@@ -1,7 +1,6 @@
 package ejercicio2;
 
 import java.io.File;
-import java.util.ArrayList;
 import java.text.SimpleDateFormat;
 import java.util.Arrays;
 
@@ -18,7 +17,7 @@ public class DirectoryTreeLister {
             // Sort into and Alphabetical order
         Arrays.sort(files);
                 for (File file : files) {
-                    String type = file.isDirectory() ? "dir" : "file";
+                    String type = file.isDirectory() ? "D" : "F";
                     String lastModified = new SimpleDateFormat("dd/MM/yyyy - HH:mm:ss").format(file.lastModified());
                     System.out.println(indent + file.getName() + " - " + type + " - " + lastModified);
                     listDirectoryTree(file, indent + "  ");
